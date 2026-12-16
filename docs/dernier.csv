@@ -2,45 +2,48 @@ ticker;name;type;date;close;gain;vol_x;r3;r6;dist
 PERI;Perion Network Ltd - Ordinary Shares;B;2026-12-14;11,68;3,36;7,66;29,2;36,45;0,85
 RYTM;Rhythm Pharmaceuticals, Inc. - Common Stock;B;2026-12-14;127,75;1,66;2,75;32,01;42,42;0,97
 SWIM;Latham Group, Inc. - Common Stock;B;2026-12-11;9,37;5,52;2,73;46,41;67,32;1,52
+QNST;QuinStreet, Inc. - Common Stock;B;2026-12-08;22,1;9,08;2,57;24,3;82,95;0,58
 ULCC;Frontier Group Holdings, Inc. - Common Stock;B;2026-12-11;9,17;13,91;2,17;62,88;46,72;4,44
+NDAQ;Nasdaq, Inc. - Common Stock;B;2026-12-08;116,02;3,26;2,1;23,14;32,56;0,95
 MMYT;MakeMyTrip Limited - Ordinary Shares;B;2026-12-11;60,2;13,18;1,95;19,09;39,51;0,12
+CMCSA;Comcast Corporation - Class A Common Stock;B;2026-12-08;27,31;8,55;1,81;11,06;14,51;0,44
 PRCH;Porch Group, Inc. - Common Stock;B;2026-12-09;23,87;4,65;1,62;46,53;153,67;0,33
 MLAB;Mesa Laboratories, Inc. - Common Stock;B;2026-12-11;150,82;6,74;1,58;24,15;42,98;0,22
-MKTX;MarketAxess Holdings, Inc. - Common Stock;A;2026-12-15;165,89;0,0;0,13;1,55;32,91;0,16
-PTC;PTC Inc. - Common Stock;A;2026-12-15;196,51;0,03;0,11;49,82;66,28;0,32
-BRZE;Braze, Inc. - Class A Common Stock;A;2026-12-15;46,65;-0,01;0,12;87,6;120,28;0,33
-RNW;ReNew Energy Global plc - Class A Shares;A;2026-12-15;6,93;-0,22;0,05;1,24;9,9;0,5
-BWIN;The Baldwin Insurance Group, Inc. - Class A Common Stock;A;2026-12-15;32,22;-0,05;0,14;0,58;72,42;0,54
-GSAT;Globalstar, Inc. - Common Stock;A;2026-12-15;86,85;0,23;0,19;6,04;8,9;0,54
-BMBL;Bumble Inc. - common stock;A;2026-12-15;6,0;0,0;0,06;100,0;96,08;0,66
-PAYO;Payoneer Global Inc. - Common Stock;A;2026-12-15;7,2;0,08;1,79;0,64;2,51;0,88
-OPCH;Option Care Health, Inc. - Common Stock;A;2026-12-15;31,51;-0,05;0,27;28,79;45,77;1,21
-VRNS;Varonis Systems, Inc. - Common Stock;A;2026-12-15;49,62;-0,15;0,17;6,13;46,56;1,36
-SLN;Silence Therapeutics Plc - American Depository Share;A;2026-12-15;19,88;0,08;0,02;59,0;196,2;1,39
-AXGN;Axogen, Inc. - Common Stock;A;2026-12-15;63,7;1,4;0,13;40,18;46,77;1,8
-OLLI;Ollie's Bargain Outlet Holdings, Inc. - Common Stock;A;2026-12-15;99,05;0,48;0,21;35,26;20,76;2,03
-WEN;Wendy's Company (The) - Common Stock;A;2026-12-15;9,69;0,16;0,2;37,77;43,06;2,07
-EXPO;Exponent, Inc. - Common Stock;A;2026-12-15;93,04;-0,55;0,08;36,8;62,25;2,2
-DPZ;Domino's Pizza Inc - Common Stock;A;2026-12-15;362,88;-0,88;0,23;20,44;13,22;2,41
-TREE;LendingTree, Inc. - Common Stock;A;2026-12-15;40,58;-0,25;0,14;52,67;5,46;2,45
-CCC;CCC Intelligent Solutions Holdings Inc. - Common Stock;A;2026-12-15;7,72;0,06;0,03;21,88;63,8;2,47
-DYN;Dyne Therapeutics, Inc. - Common Stock;A;2026-12-15;18,87;1,56;0,12;9,04;4,43;2,58
-LIVN;LivaNova PLC - Ordinary Shares;A;2026-12-15;97,59;-0,62;0,07;24,3;22,79;2,76
-GDYN;Grid Dynamics Holdings, Inc. - Class A Common Stock;A;2026-12-15;14,8;0,34;0,07;84,54;132,34;3,01
-WMG;Warner Music Group Corp. - Class A Common Stock;A;2026-12-15;33,39;0,27;0,18;17,99;15,9;3,13
-LBRX;LB Pharmaceuticals Inc - Common Stock;A;2026-12-15;44,3;1,07;0,11;4,06;60,16;3,23
-VRSK;Verisk Analytics, Inc. - Common Stock;A;2026-12-15;209,42;-1,14;0,28;15,22;16,6;3,23
-TMDX;TransMedics Group, Inc. - Common Stock;A;2026-12-15;95,56;0,46;0,12;9,14;26,04;3,47
-MSEX;Middlesex Water Company - Common Stock;A;2026-12-15;58,54;-1,23;0,13;3,96;11,55;3,59
-VCEL;Vericel Corporation - Common Stock;A;2026-12-15;61,44;0,47;0,07;52,8;59,75;3,74
-REGN;Regeneron Pharmaceuticals, Inc. - Common Stock;A;2026-12-15;1026,65;-0,76;0,14;32,54;67,01;3,87
-ALRM;Alarm.com Holdings, Inc. - Common Stock;A;2026-12-15;66,64;-1,36;0,09;20,12;44,93;3,97
-CRCT;Cricut, Inc. - Class A common stock;A;2026-12-15;9,69;1,09;0,2;73,43;114,97;3,97
-OSW;OneSpaWorld Holdings Limited - Common Shares;A;2026-12-15;31,9;0,68;0,15;47,05;21,0;3,97
-CME;CME Group Inc. - Class A Common Stock;A;2026-12-15;311,55;-1,1;0,37;14,35;19,09;3,99
-AMGN;Amgen Inc. - Common Stock;A;2026-12-15;468,44;-1,35;0,16;24,47;34,67;4,11
-DRH;Diamondrock Hospitality Company - Common Stock;A;2026-12-15;14,53;-0,95;0,2;18,42;20,88;4,22
-CCEP;Coca-Cola Europacific Partners plc - Ordinary Shares;A;2026-12-15;117,37;0,62;0,18;14,25;18,27;4,59
-CLMB;Climb Global Solutions, Inc. - Common Stock;A;2026-12-15;44,19;0,02;0,09;56,48;94,5;4,6
-PLMR;Palomar Holdings, Inc. - Common stock;A;2026-12-15;165,52;-0,83;0,2;17,58;45,11;4,87
-HAS;Hasbro, Inc. - Common Stock;A;2026-12-15;118,39;0,56;0,14;32,58;39,35;5,0
+MKTX;MarketAxess Holdings, Inc. - Common Stock;A;2026-12-14;165,89;0,01;0,69;1,54;37,1;0,16
+BRZE;Braze, Inc. - Class A Common Stock;A;2026-12-14;46,66;0,24;1,46;83,56;114,73;0,32
+PTC;PTC Inc. - Common Stock;A;2026-12-14;196,45;0,13;0,45;47,98;71,05;0,36
+BMBL;Bumble Inc. - common stock;A;2026-12-14;6,0;0,0;0,19;98,68;104,08;0,66
+XERS;Xeris Biopharma Holdings, Inc. - Common Stock;A;2026-12-14;19,18;5,38;0,82;156,07;178,78;0,72
+GSAT;Globalstar, Inc. - Common Stock;A;2026-12-14;86,65;0,56;0,75;5,89;5,97;0,77
+PAYO;Payoneer Global Inc. - Common Stock;A;2026-12-14;7,19;-0,14;1,33;0,84;2,28;0,96
+OPCH;Option Care Health, Inc. - Common Stock;A;2026-12-14;31,53;-0,1;0,78;34,06;48,52;1,16
+VRNS;Varonis Systems, Inc. - Common Stock;A;2026-12-14;49,7;0,26;1,09;4,7;46,65;1,21
+SLN;Silence Therapeutics Plc - American Depository Share;A;2026-12-14;19,86;0,0;0,07;59,39;183,71;1,46
+DPZ;Domino's Pizza Inc - Common Stock;A;2026-12-14;366,1;-0,71;0,81;17,79;15,66;1,54
+EXPO;Exponent, Inc. - Common Stock;A;2026-12-14;93,55;0,29;1,09;38,92;63,43;1,66
+VRSK;Verisk Analytics, Inc. - Common Stock;A;2026-12-14;211,84;0,37;1,34;17,64;17,39;2,12
+LIVN;LivaNova PLC - Ordinary Shares;A;2026-12-14;98,19;-0,42;0,92;23,56;23,21;2,16
+TREE;LendingTree, Inc. - Common Stock;A;2026-12-14;40,68;1,27;0,59;51,73;9,44;2,21
+WEN;Wendy's Company (The) - Common Stock;A;2026-12-14;9,67;0,83;0,73;29,62;39,94;2,22
+MSEX;Middlesex Water Company - Common Stock;A;2026-12-14;59,27;0,54;0,96;5,91;12,45;2,39
+OLLI;Ollie's Bargain Outlet Holdings, Inc. - Common Stock;A;2026-12-14;98,58;0,33;1,02;34,31;15,98;2,49
+CCC;CCC Intelligent Solutions Holdings Inc. - Common Stock;A;2026-12-14;7,71;0,0;0,46;16,82;66,52;2,53
+ALRM;Alarm.com Holdings, Inc. - Common Stock;A;2026-12-14;67,56;0,06;0,61;22,26;48,58;2,64
+AMGN;Amgen Inc. - Common Stock;A;2026-12-14;474,83;0,53;1,03;26,4;35,46;2,8
+CME;CME Group Inc. - Class A Common Stock;A;2026-12-14;315,01;0,12;1,29;14,51;18,39;2,92
+WDFC;WD-40 Company - Common Stock;A;2026-12-14;230,11;1,46;0,83;21,22;1,67;2,97
+AXGN;Axogen, Inc. - Common Stock;A;2026-12-14;62,82;1,42;0,8;39,69;43,62;3,16
+KOD;Kodiak Sciences Inc - Common Stock;A;2026-12-14;119,04;0,33;0,74;260,84;249,5;3,22
+DRH;Diamondrock Hospitality Company - Common Stock;A;2026-12-14;14,67;-1,68;1,08;18,4;22,86;3,3
+GDYN;Grid Dynamics Holdings, Inc. - Class A Common Stock;A;2026-12-14;14,75;1,44;0,5;81,43;132,28;3,34
+WMG;Warner Music Group Corp. - Class A Common Stock;A;2026-12-14;33,3;-1,22;0,95;14,63;16,88;3,39
+SMPL;The Simply Good Foods Company - Common Stock;A;2026-12-14;13,1;1,87;0,79;33,27;4,72;3,46
+TOP;TOP Financial Group Limited - Class A Ordinary Shares;A;2026-12-14;17,31;-1,42;1,1;13,29;174,76;3,83
+TMDX;TransMedics Group, Inc. - Common Stock;A;2026-12-14;95,12;5,4;0,86;7,98;26,02;3,92
+PLMR;Palomar Holdings, Inc. - Common stock;A;2026-12-14;166,91;2,29;1,1;20,56;47,69;4,07
+VCEL;Vericel Corporation - Common Stock;A;2026-12-14;61,15;-0,65;0,75;53,95;59,7;4,2
+LBRX;LB Pharmaceuticals Inc - Common Stock;A;2026-12-14;43,83;4,68;1,2;1,84;53,79;4,26
+TRUP;Trupanion, Inc. - Common Stock;A;2026-12-14;38,26;0,84;0,84;45,36;60,08;4,4
+FSV;FirstService Corporation - Common Shares;A;2026-12-14;157,07;-0,78;1,36;19,54;9,3;4,43
+CLMB;Climb Global Solutions, Inc. - Common Stock;A;2026-12-14;44,18;3,68;0,77;55,62;91,42;4,62
+OSW;OneSpaWorld Holdings Limited - Common Shares;A;2026-12-14;31,68;0,51;0,99;45,99;21,01;4,62
