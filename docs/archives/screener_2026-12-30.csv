@@ -1,0 +1,64 @@
+ticker;name;type;date;close;gain;vol_x;r3;r6;dist
+NLST;Netlist, Inc. - Common Stock;B;2026-12-29;6,52;4,32;3,88;19,85;111,69;7,25
+AVPT;AvePoint, Inc. - Class A Common Stock;B;2026-12-30;22,04;13,49;2,55;56,53;92,66;3,08
+OSPN;OneSpan Inc. - Common Stock;B;2026-12-30;29,04;7,36;1,65;62,14;97,01;2,65
+PLMR;Palomar Holdings, Inc. - Common stock;A;2026-12-30;178,92;0,54;0,6;45,12;33,83;0,19
+BRZE;Braze, Inc. - Class A Common Stock;A;2026-12-30;46,7;0,0;0,35;86,06;103,66;0,23
+CME;CME Group Inc. - Class A Common Stock;A;2026-12-30;324,22;0,17;0,44;23,76;40,35;0,34
+BMBL;Bumble Inc. - common stock;A;2026-12-30;6,01;-0,33;0,6;128,52;86,07;0,5
+CCC;CCC Intelligent Solutions Holdings Inc. - Common Stock;A;2026-12-30;7,74;-0,13;0,52;16,22;43,87;0,51
+INSM;Insmed Incorporated - Common Stock;A;2026-12-30;170,34;0,04;0,18;49,24;59,2;0,57
+GSAT;Globalstar, Inc. - Common Stock;A;2026-12-30;87,48;-0,24;0,41;5,54;8,05;0,59
+PGNY;Progyny, Inc. - Common Stock;A;2026-12-30;38,6;0,08;0,69;53,24;31,07;0,75
+RYTM;Rhythm Pharmaceuticals, Inc. - Common Stock;A;2026-12-30;127,94;0,05;0,39;34,37;15,88;0,82
+PAYO;Payoneer Global Inc. - Common Stock;A;2026-12-30;7,2;-0,28;1,07;0,84;1,55;0,83
+CDW;CDW Corporation - Common Stock;A;2026-12-30;189,61;0,59;0,61;47,95;36,99;0,91
+LIND;Lindblad Expeditions Holdings Inc.  - Common Stock;A;2026-12-30;40,38;-0,07;0,36;28,48;50,95;0,91
+VRSK;Verisk Analytics, Inc. - Common Stock;A;2026-12-30;214,3;-0,24;0,67;27,67;16,64;0,98
+SGRY;Surgery Partners, Inc. - Common Stock;A;2026-12-30;27,6;-0,33;0,19;98,99;66,27;1,08
+IDXX;IDEXX Laboratories, Inc. - Common Stock;A;2026-12-30;726,3;-0,4;0,42;39,09;35,11;1,18
+OPCH;Option Care Health, Inc. - Common Stock;A;2026-12-30;31,51;-0,06;0,32;40,11;49,76;1,22
+SLN;Silence Therapeutics Plc - American Depository Share;A;2026-12-30;19,88;-0,1;0,27;81,88;89,33;1,36
+GDYN;Grid Dynamics Holdings, Inc. - Class A Common Stock;A;2026-12-30;15,77;1,09;0,48;100,13;152,72;1,44
+DPZ;Domino's Pizza Inc - Common Stock;A;2026-12-30;378,23;-0,99;0,44;26,24;24,34;1,57
+CAE;CAE Inc - Common Shares;A;2026-12-30;29,85;0,84;1,83;24,32;18,31;1,62
+CRAI;CRA International,Inc. - Common Stock;A;2026-12-30;237,26;1,3;1,07;44,54;62,56;1,66
+ADP;Automatic Data Processing, Inc. - Common Stock;A;2026-12-30;321,51;0,05;0,38;24,59;36,39;1,75
+FROG;JFrog Ltd. - Ordinary shares;A;2026-12-30;124,63;3,36;0,66;28,43;37,88;1,8
+EXLS;ExlService Holdings, Inc. - Common Stock;A;2026-12-30;46,07;0,52;0,54;34,0;71,97;1,85
+HCSG;Healthcare Services Group, Inc. - Common Stock;A;2026-12-30;26,54;-0,38;0,86;29,78;5,69;1,89
+CTAS;Cintas Corporation - Common Stock;A;2026-12-30;228,95;-1,24;0,58;17,37;31,41;1,93
+NDAQ;Nasdaq, Inc. - Common Stock;A;2026-12-30;115,62;0,1;0,74;25,66;39,76;1,95
+PRCH;Porch Group, Inc. - Common Stock;A;2026-12-30;23,82;-1,08;0,48;42,98;49,06;1,98
+WMG;Warner Music Group Corp. - Class A Common Stock;A;2026-12-30;33,89;0,21;0,42;22,75;22,35;2,12
+LLYVK;Liberty Live Holdings, Inc. - Series C Liberty Live Group Common Stock;A;2026-12-30;114,22;-0,42;0,57;17,45;6,48;2,13
+WTW;Willis Towers Watson Public Limited Company - Ordinary Shares;A;2026-12-30;354,15;-0,98;0,38;22,87;28,76;2,13
+LLYVA;Liberty Live Holdings, Inc. - Series A Liberty Live Group Common Stock;A;2026-12-30;111,56;-0,31;1,06;17,88;7,41;2,35
+XERS;Xeris Biopharma Holdings, Inc. - Common Stock;A;2026-12-30;20,81;-0,67;0,41;117,68;160,12;2,35
+PANW;Palo Alto Networks, Inc. - Common Stock;A;2026-12-30;522,92;3,0;1,07;31,62;48,54;2,41
+AXGN;Axogen, Inc. - Common Stock;A;2026-12-30;67,38;0,73;1,88;60,73;53,07;2,6
+SKWD;Skyward Specialty Insurance Group, Inc. - Common Stock;A;2026-12-30;64,56;0,62;0,96;22,27;8,49;2,77
+REGN;Regeneron Pharmaceuticals, Inc. - Common Stock;A;2026-12-30;1038,25;-0,94;0,47;36,92;66,19;2,79
+EXPO;Exponent, Inc. - Common Stock;A;2026-12-30;92,51;-1,26;0,37;41,41;54,34;2,9
+ZS;Zscaler, Inc. - Common Stock;A;2026-12-30;304,39;3,64;0,7;52,64;107,85;2,92
+CRWD;CrowdStrike Holdings, Inc. - Class A Common Stock;A;2026-12-30;272,1;3,41;0,99;2,78;40,85;3,05
+VCEL;Vericel Corporation - Common Stock;A;2026-12-30;62,51;1,07;0,47;55,73;38,45;3,09
+AMGN;Amgen Inc. - Common Stock;A;2026-12-30;472,89;-0,78;0,6;12,19;30,87;3,2
+LBTYA;Liberty Global Ltd. - Class A Common Shares;A;2026-12-30;12,07;-0,58;0,68;32,2;6,81;3,29
+SIGI;Selective Insurance Group, Inc. - Common Stock;A;2026-12-30;102,52;-1,09;0,5;22,63;4,59;3,31
+LBTYK;Liberty Global Ltd. - Class C Common Shares;A;2026-12-30;11,94;-0,75;0,44;34,31;9,64;3,48
+ICLR;ICON plc - Ordinary Shares;A;2026-12-30;211,38;-1,59;0,29;24,35;20,75;3,5
+SIRI;SiriusXM Holdings Inc. - Common Stock;A;2026-12-30;33,21;-1,07;0,51;28,32;10,88;3,6
+OLLI;Ollie's Bargain Outlet Holdings, Inc. - Common Stock;A;2026-12-30;99,78;-1,96;0,51;16,5;32,14;3,64
+SBRA;Sabra Health Care REIT, Inc. - Common Stock;A;2026-12-30;22,03;-0,94;0,77;11,71;11,94;3,67
+CRCT;Cricut, Inc. - Class A common stock;A;2026-12-30;10,37;-1,05;0,55;62,54;133,03;3,8
+PNRG;PrimeEnergy Resources Corporation - Common Stock;A;2026-12-30;247,05;-0,36;0,56;25,09;45,28;3,92
+MGNI;Magnite, Inc. - Common Stock;A;2026-12-30;32,55;-2,08;0,51;28,86;60,5;3,98
+AZTA;Azenta, Inc. - Common Stock;A;2026-12-30;49,85;-1,09;0,49;42,88;90,34;4,1
+SBUX;Starbucks Corporation - Common Stock;A;2026-12-30;107,37;-0,42;0,51;14,27;3,85;4,24
+FWONK;Liberty Media Corporation - Series C Common Stock;A;2026-12-30;112,76;0,25;0,36;22,03;14,62;4,33
+IBEX;IBEX Limited - Common Share;A;2026-12-30;62,06;1,7;0,46;43,45;96,38;4,34
+PTGX;Protagonist Therapeutics, Inc. - Common Stock;A;2026-12-30;148,07;-1,42;0,46;5,1;18,3;4,54
+CTKB;Cytek Biosciences, Inc. - Common Stock;A;2026-12-30;6,66;-1,62;0,49;11,74;45,41;4,56
+TRUP;Trupanion, Inc. - Common Stock;A;2026-12-30;39,12;-0,81;0,37;67,47;49,6;4,56
+FWONA;Liberty Media Corporation - Series A Common Stock;A;2026-12-30;108,52;0,18;0,56;28,23;19,99;4,73
